@@ -29,10 +29,9 @@ https://fasalsetu-ai-frontend.onrender.com/
 
 To bridge the gap between farmers and technology by making intelligent farming support simple, accessible, and practical.
 
-👨‍💻 Developer
+👨‍💻 Developers
 
-Utkarsh Pandey
-Independently developed as a solo hackathon project.
+HACK FORGE TEAM
 
 ---
 
